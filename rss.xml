@@ -5,8 +5,17 @@
     <link>https://www.micro-creche-tarbes.fr/blog/</link>
     <description>Conseils petite enfance, éveil et quotidien des tout-petits à la micro-crèche Les P'tits Soleils à Tarbes.</description>
     <language>fr-FR</language>
-    <lastBuildDate>Mon, 23 Nov 2026 09:00:00 +0200</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 09:00:00 +0200</lastBuildDate>
     <atom:link href="https://www.micro-creche-tarbes.fr/rss.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>Montessori chez les tout-petits : réalités et mythes</title>
+      <link>https://www.micro-creche-tarbes.fr/blog/montessori-chez-petits-c-n/</link>
+      <guid isPermaLink="true">https://www.micro-creche-tarbes.fr/blog/montessori-chez-petits-c-n/</guid>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 +0200</pubDate>
+      <category>Blog</category>
+      <description>À Tarbes et dans l'agglomération tarbaise, la pédagogie Montessori suscite un vif intérêt pour l'accueil des tout-petits. Mais que signifie vraiment cette approche pour les enfants de 10 semaines à 3 ans, accueillis à la micro-crèche Les P'tits Soleils ? Éclaircissons ensemble les idées reçues et découvrons comment cette méthode contribue à l'éveil et l'autonomie des jeunes enfants.</description>
+    </item>
 
     <item>
       <title>La motricité libre selon Emmi Pikler</title>
