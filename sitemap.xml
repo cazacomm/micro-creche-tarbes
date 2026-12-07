@@ -38,7 +38,7 @@
   </url>
   <url>
     <loc>https://www.micro-creche-tarbes.fr/blog/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -69,6 +69,12 @@
   <url>
     <loc>https://www.micro-creche-tarbes.fr/blog/montessori-chez-petits-c-n/</loc>
     <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.micro-creche-tarbes.fr/blog/quand-commencer-demarches-garde-enfant-tarbes/</loc>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
